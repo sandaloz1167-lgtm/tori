@@ -1,0 +1,5 @@
+INVITACIÓN MIS XVIII - MIRIAM ESTRELLA
+
+Abre index.html para ver la invitación. Al abrir el sobre, la tarjeta sale hacia arriba y hace zoom para mostrar la invitación.
+La foto de Miriam en el salón con el caballo se sustituyó por assets/13.jpg. La presentación termina con assets/12.jpg.
+La música está integrada y también incluida como archivo en assets. Abre index.html en un navegador moderno; no requiere instalación.
